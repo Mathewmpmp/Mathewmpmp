@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Mathew M P
 
-<!--
-**Mathewmpmp/Mathewmpmp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Assistant Manager – Data & Business Analytics  
+📊 Power BI | SQL | Python | SAP Analytics  
 
-Here are some ideas to get you started:
+I specialize in turning business data into CXO-level insights that drive revenue, optimize operations, and improve decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Key Achievements
+- Built executive dashboards for Sales & Finance
+- Reduced revenue leakage through analytics
+- Automated MIS reporting systems
+- Integrated SAP + SQL + Excel data pipelines
+
+---
+
+## 📊 Featured Projects
+🔹 Sales Performance Dashboard  
+🔹 Purchase & Cost Optimization Analysis  
+🔹 Revenue Leakage Detection  
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: (your link)
+- Email: pmwehtam@gmail.com
